@@ -2466,8 +2466,8 @@ config TARGET_PRODUCT_SHENNONG
 	bool "Target product is shennong"
 	default n
 
-config TARGET_PRODUCT_AURORA
-	bool "Target product is aurora"
+config TARGET_PRODUCT_AURORE
+	bool "Target product is aurore"
 	default n
 
 config TARGET_PRODUCT_MANET
